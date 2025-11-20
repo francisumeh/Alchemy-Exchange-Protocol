@@ -1,0 +1,11 @@
+[project]
+name = "exchange"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.alchemy]
+path = "contracts/alchemy.clar"
+depends_on = []
